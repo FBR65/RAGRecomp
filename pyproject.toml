@@ -1,0 +1,42 @@
+[project]
+name = "ragrecomp"
+version = "0.1.0"
+description = "RECOMP: Retrieval-Augmented Language Models with Compression and Selective Augmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "sentence-transformers>=2.2.0",
+    "transformers>=4.30.0",
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "scikit-learn>=1.3.0",
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+    "click>=8.1.0",
+    "tqdm>=4.65.0",
+    "nltk>=3.8.0",
+    "rank_bm25>=0.2.0",
+    "openai>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+ragrecomp = "ragrecomp.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ragrecomp"]
+
+[tool.hatch.build.targets.sdist]
+include = ["ragrecomp/*"]
