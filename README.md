@@ -359,10 +359,6 @@ python main.py
 
 Dieses Projekt folgt der gleichen Lizenz wie das ursprüngliche RECOMP-Paper.
 
-## Beiträge
-
-Beiträge willkommen! Bitte erstellen Sie ein Issue oder einen Pull Request.
-
 ## Referenzen
 
 - Xu, F., Shi, W., & Choi, E. (2023). RECOMP: IMPROVING RETRIEVAL-AUGMENTED LMS WITH COMPRESSION AND SELECTIVE AUGMENTATION. arXiv:2310.04408.
